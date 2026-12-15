@@ -2,10 +2,9 @@ KPOP 週邊商城
 
 參考 Buyee、KPM、K-MONSTAR 等跨境與韓流電商平台設計的 KPOP 週邊購物網站，支援中、英、日、韓四語系切換、多重條件篩選與完整前端購物結帳流程。
 
-畫面預覽 / Demo
+Demo
 
-• 線上 Demo：（填入你的 GitHub Pages / Vercel 網址）
-• 畫面截圖：（建議放首頁、商品篩選頁、購物車抽屜 2～3 張截圖）
+• Demo影片：https://www.youtube.com/watch?v=o6UKGT4qjy4
 
 核心功能
 
@@ -14,7 +13,7 @@ KPOP 週邊商城
 • 購物車與結帳流程： 實作獨立購物車頁與右側滑出式抽屜（CartDrawer），支援新增、移除與即時金額試算，並串接結帳表單與訂單查詢。
 • 會員與表單驗證： 支援頁籤切換式登入／註冊彈窗（AuthModal），以及註冊、登入、結帳、聯絡我們表單驗證。
 
-技術棧
+技術
 
 • 前端框架與路由： React、React Router
 • 狀態管理與資料保存： React Context API、LocalStorage
